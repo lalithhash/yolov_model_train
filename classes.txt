@@ -1,0 +1,3 @@
+chair
+diningtable
+person

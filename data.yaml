@@ -1,0 +1,4 @@
+train: C:/Users/gnbha/Downloads/model_train_new/VOC2012_test/VOC2012_test/images
+val: C:/Users/gnbha/Downloads/model_train_new/VOC2012_test/VOC2012_test/images
+nc: 3
+names: ['chair', 'diningtable', 'person']
